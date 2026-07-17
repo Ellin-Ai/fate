@@ -1,0 +1,27 @@
+{
+  "name": "fate",
+  "version": "1.0.0",
+  "description": "紫微斗數排命盤系統 - Ziwei Dushu Chart Generation System",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "demo": "npm run build && node dist/demo.js",
+    "dev": "ts-node src/main.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "紫微斗數",
+    "Ziwei Dushu",
+    "命盤",
+    "占星",
+    "排盤"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.0.0"
+  },
+  "dependencies": {}
+}
